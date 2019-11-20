@@ -7,8 +7,9 @@
 
 [Configuration](https://github.com/Buam/ultimatesigns/wiki/Configuration)
 
-* [Custom Variables and Aliases](https://github.com/Buam/ultimatesigns/wiki/Custom-Variables-and-Aliases)
+* [Custom Variables and Aliases](https://github.com/Buam/ultimatesigns/wiki/Custom-Variables-&-Aliases)
 
 Sign Tools
-* Editing Signs
-* Copying Signs
+
+* [Editing Signs](https://github.com/Buam/ultimatesigns/wiki/Editing-Signs)
+* [Copying Signs](https://github.com/Buam/ultimatesigns/wiki/Copying-Signs)
