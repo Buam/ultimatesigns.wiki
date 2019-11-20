@@ -5,6 +5,7 @@ UltimateSigns is the ultimate Sign plugin for Bukkit/Spigot or PaperMC Servers. 
 ## Main features
 * Colors on signs with color codes
 * Per user signs
+* Custom constant variables
 * Commands on signs
 * Different commands for left and right click
 * Execute commands as the console
