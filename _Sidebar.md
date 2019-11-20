@@ -1,6 +1,6 @@
 [Overview](https://github.com/Buam/ultimatesigns/wiki)
 
-Using Signs
+[Using Signs](https://github.com/Buam/ultimatesigns/wiki/Using-Signs)
 * Command Signs
 * Sign Permissions
 
