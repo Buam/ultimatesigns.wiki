@@ -1,0 +1,1 @@
+Signs can be quickly copied by using the `/ultimatesigns copy` command while looking at a sign. After placing another sign and looking at it, you can use the command `/ultimatesigns paste` to paste all the commands, permissions and even the text of the sign onto another one. 
