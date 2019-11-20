@@ -1,4 +1,4 @@
-Commands can easily added to signs that will be executed if a player left- or right-clicks on a sign.
+Commands can easily be added to signs that will be executed if a player left- or right-clicks on a sign.
 
 ## Adding, removing and editing commands
 You can add a command to a sign using the `/ultimatesigns cmd add` command.
@@ -18,6 +18,6 @@ There are multiple ways to modify the behavior of commands. They can either be p
 * `(endif)` ends an if statement (it will execute commands before this statement) 
 * `(for <number>)` executes the following commands n-times
 * `(endfor)` ends a for loop
-* `(goto <number>)` jumps to the specified command (starting at 0). **Should always be used with an if-statement!**
+* `(goto <number>)` jumps to the specified command (starting at 1). **Should always be used with an if-statement!**
 * `(msg <player> "Message")` sends a message to a player (example: `(msg Notch "Your level is [level]")`)
 * `(delay <number>)` delays the next command by n-milliseconds
