@@ -1,11 +1,5 @@
+## Commands
 This is a list of all commands that you can use with this plugin.
-
-Aliases for the main `/ultimatesigns` command are:
-* `/us`
-* `/usigns`
-* `/usign`
-* `/ultimatesign`
-
 
 Command | Permission | Function
 --- | --- | ---
@@ -23,6 +17,12 @@ Command | Permission | Function
 /us edit | ultimatesigns.cmd.edit | Toggle edit mode
 /us copy | ultimatesigns.cmd.copy | Copy the sign you're looking at
 /us paste | ultimatesigns.cmd.copy | Paste a previously copied sign
+
+Aliases for the main `/ultimatesigns` command are:
+* `/us`
+* `/usigns`
+* `/usign`
+* `/ultimatesign`
 
 ## Additional Permissions
 
