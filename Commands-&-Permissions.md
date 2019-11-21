@@ -1,4 +1,10 @@
-This is a list of all commands that you can use with this plugin.
+This is a list of all commands that you can use with this plugin
+Aliases for the main `/ultimatesigns` command are:
+* `/us`
+* `/usigns`
+* `/usign`
+* `/ultimatesign`
+
 
 Command | Permission | Function
 --- | --- | ---
