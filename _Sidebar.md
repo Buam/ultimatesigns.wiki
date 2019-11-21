@@ -1,5 +1,7 @@
 [Overview](https://github.com/Buam/ultimatesigns/wiki)
 
+[Commands and Permissions](https://github.com/Buam/ultimatesigns/wiki/Commands-&-Permissions)
+
 [Using Signs](https://github.com/Buam/ultimatesigns/wiki/Using-Signs)
 
 * [Command Signs](https://github.com/Buam/ultimatesigns/wiki/Command-Signs)
