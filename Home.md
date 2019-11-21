@@ -1,6 +1,6 @@
 # Welcome to the UltimateSigns Wiki!
 
-UltimateSigns is the ultimate Sign plugin for Bukkit/Spigot or PaperMC Servers. It includes features such as colored signs with easy-to-use color codes, command signs, **PER USER** signs to display a players name, displayname, level or even Balance!
+UltimateSigns is the ultimate Sign plugin for Bukkit/Spigot or PaperMC Servers. It includes features such as colored signs with easy-to-use color codes, command signs, per-user signs to display a players name, displayname, level or even Balance!
 
 This plugin can completely replace plugins such as ColoredSigns or CommandSigns since it offers the same features.
 
