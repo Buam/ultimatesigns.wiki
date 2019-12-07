@@ -15,6 +15,9 @@ To use variables on signs simply put your variable in brackets [] for example:
 &6Hey, [player]!
 &cPlayers online: [online]
 ```
-You can also define your own custom variables. 
 
-Since variables often don't fit on signs, you can define aliases for them. 
+### Variables
+These are all the variables that are available to you:
+Variable | Function
+---- | ----
+Hey | Test
