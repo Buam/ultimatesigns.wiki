@@ -23,7 +23,7 @@ These are all the variables that are available to you:
 |---------------|-----------------------------------------------------------|
 | [balance]     | The player's balance. Requires Vault                      |
 | [displayname] | The player's displayname including Prefix and Suffix      |
-| [name]        | The player's name                                         |
+| [player]        | The player's name                                         |
 | [uuid]        | The unique identifier of a player                         |
 | [world]       | The name of the world a player is in                      |
 | [level]       | The experience level of a player                          |
