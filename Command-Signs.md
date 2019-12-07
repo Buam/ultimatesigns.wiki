@@ -21,3 +21,4 @@ There are multiple ways to modify the behavior of commands. They can either be p
 * `(goto <number>)` jumps to the specified command (starting at 1). **Should always be used with an if-statement!**
 * `(msg <player> "Message")` sends a message to a player (example: `(msg Notch "Your level is [level]")`)
 * `(delay <number>)` delays the next command by n-milliseconds
+
