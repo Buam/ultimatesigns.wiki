@@ -19,5 +19,14 @@ To use variables on signs simply put your variable in brackets [] for example:
 ### Variables
 These are all the variables that are available to you:
 Variable | Function
----- | ----
-Hey | Test
+| Variable      | Function                                                  |
+|---------------|-----------------------------------------------------------|
+| [balance]     | The player's balance. Requires Vault                      |
+| [displayname] | The player's displayname including Prefix and Suffix      |
+| [name]        | The player's name                                         |
+| [uuid]        | The unique identifier of a player                         |
+| [world]       | The name of the world a player is in                      |
+| [level]       | The experience level of a player                          |
+| [online]      | How many players are online on the server                 |
+| [lastused]    | The time in seconds since the player has last used a sign |
+| [uses]        | How many times the player has used this sign              |
