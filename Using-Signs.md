@@ -18,7 +18,7 @@ To use variables on signs simply put your variable in brackets [] for example:
 
 ### Variables
 These are all the variables that are available to you:
-Variable | Function
+
 | Variable      | Function                                                  |
 |---------------|-----------------------------------------------------------|
 | [balance]     | The player's balance. Requires Vault                      |
