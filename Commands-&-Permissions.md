@@ -28,6 +28,7 @@ Aliases for the main `/ultimatesigns` command are:
 
 Permission | Function
 --- | ---
+ultimatesigns.admin | Allows you to view the help menu and get notified when a developer joins
 ultimatesigns.update | Signs will only be updated for a player if he has this permission. You can configure if players should require this permission
 ultimatesigns.console | Allows a player to add console commands to a sign since it is possible to execute any command with the (console) modifier
 ultimatesigns.break | Players who have this permission can break every sign, even if they don't own it
