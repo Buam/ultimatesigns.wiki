@@ -22,7 +22,7 @@ To use placeholders on signs, simply put the Placeholder on the sign like this:
 &1Hey,
 &6%player_name%
 ```
-
+This feature requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 ### Variables
 These are all the variables that are available to you:
 
