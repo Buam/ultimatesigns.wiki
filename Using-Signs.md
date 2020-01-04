@@ -16,6 +16,13 @@ To use variables on signs simply put your variable in brackets [] for example:
 &cPlayers online: [online]
 ```
 
+### Using Placeholders
+To use placeholders on signs, simply put the Placeholder on the sign like this:
+```
+&1Hey,
+&6%player_name%
+```
+
 ### Variables
 These are all the variables that are available to you:
 
